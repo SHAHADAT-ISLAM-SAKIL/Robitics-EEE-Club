@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin - EEE Club</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body class="theme-eee" data-section="eee">
+  <nav class="navbar">
+    <div class="nav-inner">
+      <div class="nav-left">
+        <img src="../../assets/images/logo.svg" alt="Logo">
+        <span>EEE Admin</span>
+      </div>
+      <div class="hamburger"><span></span><span></span><span></span></div>
+      <div class="nav-links">
+        <a href="../index.html">Public Site</a>
+        <a href="#" data-logout-btn class="btn btn-accent">Logout</a>
+      </div>
+    </div>
+  </nav>
+
+  <section class="section">
+    <div class="container">
+      <h1 class="accent">Admin Panel</h1>
+      <p class="muted">Approve members, manage notices and events.</p>
+      <div class="card" style="margin-bottom:14px;">
+        <h3>Pending Members</h3>
+        <div id="pendingList" class="list"></div>
+      </div>
+      <div class="cards">
+        <div class="card" style="grid-column: span 6;">
+          <h3>Add Event</h3>
+          <form id="addEventForm" class="form">
+            <div class="row"><label>Title</label><input name="title" required></div>
+            <div class="row"><label>Date</label><input type="date" name="date" required></div>
+            <div class="row"><label>Image URL</label><input name="img"></div>
+            <div class="row"><label>Short Text</label><input name="text"></div>
+            <div class="actions"><button class="btn btn-accent">Add Event</button></div>
+          </form>
+          <h3 style="margin-top:14px;">Manage Events</h3>
+          <div id="manageEvents" class="list"></div>
+        </div>
+        <div class="card" style="grid-column: span 6;">
+          <h3>Add Notice</h3>
+          <form id="addNoticeForm" class="form">
+            <div class="row"><label>Title</label><input name="title" required></div>
+            <div class="row"><label>Text</label><input name="text" required></div>
+            <div class="actions"><button class="btn btn-accent">Add Notice</button></div>
+          </form>
+          <h3 style="margin-top:14px;">Manage Notices</h3>
+          <div id="manageNotices" class="list"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer"><div class="footer-inner"><div class="footer-col"><h4>Quick Links</h4><ul><li><a href="../index.html">Home</a></li><li><a href="../events.html">Events</a></li><li><a href="../gallery.html">Gallery</a></li><li><a href="../notice.html">Notice</a></li></ul></div><div class="footer-col"><h4>Contact</h4><ul><li>Email: eee@ccnust.edu</li><li>Facebook: @ccnusteee</li><li>Address: CCNUST Campus</li><li>WhatsApp: +880-000-000000</li></ul></div><div class="footer-col"><h4>Follow</h4><div class="social"><a href="#"><i class="fab fa-facebook"></i></a><a href="#"><i class="fab fa-youtube"></i></a><a href="#"><i class="fab fa-instagram"></i></a></div></div></div><div class="copyright">© 2025 CCNUST EEE Club</div></footer>
+
+  <script src="../../assets/js/app.js"></script>
+</body>
+</html>
+
+

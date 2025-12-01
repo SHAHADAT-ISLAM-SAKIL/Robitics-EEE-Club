@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About - Robotics Club</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  
+  <style>
+    .about-section { margin-top: 20px; }
+
+    .role-card {
+      background: #ffffff10;
+      padding: 18px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      transition: .2s;
+      border: 1px solid #ffffff25;
+    }
+
+    .role-card:hover {
+      background: #ffffff20;
+      transform: translateY(-2px);
+    }
+
+    .role-card img {
+      width: 70px;
+      height: 70px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid #00bcd4;
+    }
+
+    .role-name { font-size: 18px; font-weight: 700; }
+    .role-title { font-size: 14px; opacity: .75; }
+  </style>
+
+</head>
+
+<body class="theme-robotics" data-section="robotics">
+
+  <!-- NAVIGATION -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <div class="nav-left">
+        <img src="../assets/images/logo.svg" alt="Logo">
+        <span>Robotics Club</span>
+      </div>
+      <div class="hamburger"><span></span><span></span><span></span></div>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="team.html">Members</a>
+        <a href="events.html">Events</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="notice.html">Notice</a>
+        <a class="active" href="about.html">About</a>
+        <a data-login-link href="login.html" class="btn btn-accent">Login / Register</a>
+        <a data-logout-btn href="#" class="btn btn-accent" style="display:none">Logout</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ABOUT SECTION -->
+  <style>
+/* ------------------- Global ------------------- */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:"Poppins", sans-serif;
+}
+
+body{
+  background:#f4f7fe;
+  padding:40px 0;
+}
+
+.container{
+  width:95%;
+  max-width:1200px;
+  margin:auto;
+}
+
+h1, h2{
+  color:#222;
+  font-weight:700;
+  text-align:center;
+  margin-bottom:25px;
+}
+
+.accent{
+  position:relative;
+  display:inline-block;
+}
+
+.accent::after{
+  content:"";
+  width:50px;
+  height:4px;
+  background:#4361ee;
+  display:block;
+  margin:8px auto 0;
+  border-radius:3px;
+}
+
+/* ------------------- Mission/Vision Cards ------------------- */
+.section .card{
+  background:#fff;
+  padding:25px;
+  border-radius:18px;
+  margin-bottom:20px;
+  box-shadow:0 6px 18px rgba(0,0,0,0.08);
+  transition:0.3s ease;
+}
+
+.section .card:hover{
+  transform:translateY(-6px);
+  box-shadow:0 12px 25px rgba(0,0,0,0.12);
+}
+
+.section .card h3{
+  margin-bottom:12px;
+  color:#111;
+  font-size:22px;
+}
+
+/* ------------------- Role Cards ------------------- */
+.cards{
+  display:grid;
+  grid-template-columns:repeat(12, 1fr);
+  gap:20px;
+  margin-top:20px;
+}
+
+.role-card{
+  grid-column:span 12;
+  background:#fff;
+  padding:18px;
+  border-radius:15px;
+  display:flex;
+  align-items:center;
+  gap:15px;
+  box-shadow:0 4px 14px rgba(0,0,0,0.07);
+  transition:0.3s ease;
+}
+
+.role-card:hover{
+  transform:translateY(-5px);
+  box-shadow:0 10px 22px rgba(0,0,0,0.1);
+}
+
+.role-card img{
+  width:70px;
+  height:70px;
+  border-radius:50%;
+  object-fit:cover;
+  border:3px solid #4361ee;
+}
+
+.role-name{
+  font-size:18px;
+  font-weight:600;
+  color:#111;
+}
+
+.role-title{
+  font-size:14px;
+  color:#555;
+}
+
+/* ------------------- Responsive ------------------- */
+@media (min-width:768px){
+  .role-card{
+    grid-column:span 6;
+  }
+}
+
+@media (min-width:1024px){
+  .role-card{
+    grid-column:span 4;
+  }
+
+  .role-card:nth-child(1){
+    grid-column:span 12 !important; /* Faculty Advisor stays full width */
+  }
+}
+</style>
+
+</head>
+<body>
+
+<section class="section about-section">
+    <div class="container">
+      
+      <h1 class="accent">About the Robotics Club</h1>
+
+      <!-- Mission -->
+      <div class="card">
+        <h3>🧭 Mission</h3>
+        <p>
+          To inspire and equip students with hands-on experience in robotics, automation, and AI through research,
+          projects, and competitions — nurturing future innovators who can solve real-world problems using technology.
+        </p>
+      </div>
+
+      <!-- Vision -->
+      <div class="card">
+        <h3>🌍 Vision</h3>
+        <p>
+          To establish CCNUST as a center of excellence in robotics innovation — where creativity meets engineering,
+          and students lead the way in shaping the next generation of intelligent machines.
+        </p>
+      </div>
+
+      <h2 class="accent" style="margin-top:25px;">Club Leadership</h2>
+
+      <!-- Leadership Members -->
+      <div class="cards">
+
+        <!-- Faculty Advisor -->
+        <div class="role-card">
+          <img src="https://scontent.fcgp27-1.fna.fbcdn.net/v/t39.30808-6/577046616_2442948772769046_7157019643272870689_n.jpg?_nc_cat=102&ccb=1-7&_nc_sid=6ee11a&_nc_eui2=AeGxn2hAJ8-bNjfksH9BCaHvyCXFUKVZvifIJcVQpVm-J7TKLRWrpVN6MNKi1_Xi7PFOVmjA6hcK5jjf7dLxklwA&_nc_ohc=IcqpTND2hXsQ7kNvwF9XTHm&_nc_oc=AdlOPhSpRxOH96pl-VmeZq9k1jnRm3ybEuD4bE6jy945ff0-vF1MB5J7laqC7mW28FI&_nc_zt=23&_nc_ht=scontent.fcgp27-1.fna&_nc_gid=fsdNQtuf8SxN1Tkb4MojPQ&oh=00_AfihXHJFkygOf0KBKc72G1oLbWeHowvI5HPezJ5rOv4Imw&oe=6933CD35">
+          <div>
+            <p class="role-name">Aftab Uddin Alif</p>
+            <p class="role-title">Faculty Advisor</p>
+          </div>
+        </div>
+
+        <!-- President -->
+        <div class="role-card">
+          <img src="https://scontent.fcgp38-1.fna.fbcdn.net/v/t39.30808-6/500226195_1413027223230577_6065196505008688938_n.jpg?stp=cp6_dst-jpg_tt6&_nc_cat=111&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeGD3cS94QkDOYbv8ycDDIUD_paI6hQMh5r-lojqFAyHmmnzJ16QyILV3Bj360OZmVKxPfBQu8LFjeSNE9JqF1ix&_nc_ohc=RSg3-9Sg_8MQ7kNvwHz1w67&_nc_oc=AdkoJ75m8UaWiH0tvL9qmCdL9LhEu0gh3Usk2qbk_U1-oUfAMruAqZT9RYkGu43r7A8&_nc_zt=23&_nc_ht=scontent.fcgp38-1.fna&_nc_gid=qWzNpUDi03YSaTj8zUjNDg&oh=00_AfjL5Re5Xkl5ilDfFva4ptMKbrBK5mG58NB4IHm6hZzrrA&oe=6933D294">
+          <div>
+            <p class="role-name">Shahadat Islam Shakil</p>
+            <p class="role-title">President</p>
+          </div>
+        </div>
+
+   
+
+        <!-- Joint Secretary -->
+        <div class="role-card">
+          <img src="https://scontent.fcgp38-1.fna.fbcdn.net/v/t39.30808-6/583767130_2620217198352930_191604619635656971_n.jpg?_nc_cat=109&ccb=1-7&_nc_sid=6ee11a&_nc_eui2=AeHH_z1NjONNQjlvwM-dDa9GrqokNcal2peuqiQ1xqXal2v1YifSsJ_Wl7_K0Obt_bV5Yc5Uyv0tFk1Wb0WSfFGG&_nc_ohc=y1C2vCA4DkAQ7kNvwGgX8UN&_nc_oc=AdnSjXr5HXSvij6_ZrIPMK6BVPnCsluzDcPS-9ukgvYHYbqbPDJwfy-ZJcx3YGlqCq8&_nc_zt=23&_nc_ht=scontent.fcgp38-1.fna&_nc_gid=Vfc5U4RVQzJ9f4dM-osPdg&oh=00_AfhVpv41ocTf0wYaNo9qA9UP935uNFvhdCN1SliEUMSLFA&oe=6933BBFA">
+          <div>
+            <p class="role-name">Nafis kamal Emon</p>
+            <p class="role-title">Joint Secretary</p>
+          </div>
+        </div>
+
+        <!-- Financial Secretary -->
+        <div class="role-card">
+          <img src="#">
+          <div>
+            <p class="role-name">Pending</p>
+            <p class="role-title">Financial Secretary</p>
+          </div>
+        </div>
+
+        <!-- Deputy Financial Secretary -->
+        <div class="role-card">
+          <img src="@">
+          <div>
+            <p class="role-name">Farhan Al Masud</p>
+            <p class="role-title">Deputy Financial Secretary</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+</section>
+
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="notice.html">Notice</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li>Email: robotics@ccnust.edu</li>
+          <li>Facebook: @ccnustrobotics</li>
+          <li>Address: CCNUST Campus</li>
+          <li>WhatsApp: +880-000-000000</li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Follow</h4>
+        <div class="social">
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="copyright">© 2025 CCNUST Robotics Club</div>
+  </footer>
+
+  <script src="../assets/js/app.js"></script>
+
+</body>
+</html>

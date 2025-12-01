@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About - EEE Club</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body class="theme-eee" data-section="eee">
+  <nav class="navbar">
+    <div class="nav-inner">
+      <div class="nav-left">
+        <img src="../assets/images/logo.svg" alt="Logo">
+        <span>EEE Club</span>
+      </div>
+      <div class="hamburger"><span></span><span></span><span></span></div>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="team.html">Members</a>
+        <a href="events.html">Events</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="notice.html">Notice</a>
+        <a class="active" href="about.html">About</a>
+        <a data-login-link href="login.html" class="btn btn-accent">Login / Register</a>
+        <a data-logout-btn href="#" class="btn btn-accent" style="display:none">Logout</a>
+      </div>
+    </div>
+  </nav>
+
+ <style>
+/* Global */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:"Poppins", sans-serif;
+}
+
+body{
+  background:#f5f8ff;
+  padding:40px 0;
+}
+
+.container{
+  width:95%;
+  max-width:1200px;
+  margin:auto;
+}
+
+h1, h3{
+  color:#111;
+}
+
+.accent{
+  position:relative;
+  display:inline-block;
+}
+
+.accent::after{
+  content:"";
+  width:60px;
+  height:4px;
+  background:#0a84ff;
+  display:block;
+  margin:8px auto 0;
+  border-radius:3px;
+}
+
+/* Main Cards */
+.card{
+  background:#ffffff;
+  padding:25px;
+  border-radius:16px;
+  margin-bottom:20px;
+  box-shadow:0 6px 20px rgba(0,0,0,0.08);
+  transition:0.32s ease;
+}
+
+.card:hover{
+  transform:translateY(-6px);
+  box-shadow:0 10px 26px rgba(0,0,0,0.12);
+}
+
+.card h3{
+  margin-bottom:12px;
+  font-size:22px;
+}
+
+.card p{
+  color:#333;
+  line-height:1.6;
+}
+
+/* Leadership Grid */
+.cards{
+  display:grid;
+  grid-template-columns:repeat(12, 1fr);
+  gap:20px;
+  margin-top:15px;
+}
+
+.cards .card{
+  text-align:center;
+  padding:30px 20px;
+}
+
+.muted{
+  color:#666;
+  font-size:15px;
+}
+
+/* Responsive */
+@media (min-width:768px){
+  .cards .card{
+    grid-column:span 6 !important;
+  }
+}
+
+@media (min-width:1024px){
+  .cards .card{
+    grid-column:span 6 !important;
+  }
+}
+</style>
+</head>
+<body>
+
+
+<section class="section">
+    <div class="container">
+
+      <h1 class="accent">About the EEE Club</h1>
+
+      <!-- Mission -->
+      <div class="card">
+        <h3>🧭 Mission</h3>
+        <p>Mission<br><br>
+        To build a collaborative environment for Electrical and Electronic Engineering students to explore power systems, electronics, and renewable energy — through workshops, seminars, and practical innovation.
+        </p>
+      </div>
+
+      <!-- Vision -->
+      <div class="card">
+        <h3>🌍 Vision</h3>
+        <p>Vision<br><br>
+        To empower EEE students with the knowledge and practical expertise needed to lead the transition toward smarter, greener, and more efficient electrical technologies.
+        </p>
+      </div>
+
+      <!-- Leadership Section -->
+      <div class="cards">
+        
+        <div class="card">
+          <h3>Faculty Advisor</h3>
+          <p class="muted">Mohammaed Sayem | Lecturer of EEE</p>
+        </div>
+
+        <div class="card">
+          <h3>President</h3>
+          <p class="muted">Tangir Ahmed | 9th Batch</p>
+        </div>
+
+      </div>
+    </div>
+</section>
+  <footer class="site-footer"><div class="footer-inner"><div class="footer-col"><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="events.html">Events</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="notice.html">Notice</a></li></ul></div><div class="footer-col"><h4>Contact</h4><ul><li>Email: eee@ccnust.edu</li><li>Facebook: @ccnusteee</li><li>Address: CCNUST Campus</li><li>WhatsApp: +880-000-000000</li></ul></div><div class="footer-col"><h4>Follow</h4><div class="social"><a href="#"><i class="fab fa-facebook"></i></a><a href="#"><i class="fab fa-youtube"></i></a><a href="#"><i class="fab fa-instagram"></i></a></div></div></div><div class="copyright">© 2025 CCNUST EEE Club</div></footer>
+
+  <script src="../assets/js/app.js"></script>
+</body>
+</html>
+
+
